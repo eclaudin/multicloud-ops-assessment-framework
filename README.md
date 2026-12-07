@@ -25,17 +25,5 @@ Illustrative dashboards for backup governance, AWS Systems Manager patch complia
       </a>
       <br><strong>Backup Governance</strong>
     </td>
-    <td align="center">
-      <a href="https://raw.githubusercontent.com/eclaudin/multicloud-ops-assessment-framework/main/assets/SSM-Patch.png">
-        <img src="./assets/SSM-Patch.png" alt="AWS Systems Manager patching and compliance dashboard" width="260">
-      </a>
-      <br><strong>Patch Compliance</strong>
-    </td>
-    <td align="center">
-      <a href="https://raw.githubusercontent.com/eclaudin/multicloud-ops-assessment-framework/main/assets/Inventory.png">
-        <img src="./assets/Inventory.png" alt="Google Cloud inventory and governance dashboard" width="260">
-      </a>
-      <br><strong>Cloud Inventory</strong>
-    </td>
-  </tr>
+    </tr>
 </table>
