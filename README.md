@@ -12,3 +12,38 @@ flowchart LR
     B --> C["3. Risk Prioritization (Severity & Impact Matrix)"]
     C --> D["4. Actionable Roadmap (30 / 90 / 180 Days)"]
 ```
+
+---
+
+### Assessment Examples
+
+#### Backup Governance & Audit Observability
+
+Illustrative dashboard for multicloud backup coverage, governance, and audit reporting.
+
+<p align="center">
+  <a href="assets/Backup-Audit.png">
+    <img src="assets/Backup-Audit.png" alt="Multicloud backup governance and audit dashboard" width="600">
+  </a>
+</p>
+
+#### Modernization & Operational Governance
+
+Examples of patch compliance and cloud inventory evidence used in read-only operational assessments.
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="assets/SSM-Patch.png">
+        <img src="assets/SSM-Patch.png" alt="AWS Systems Manager patching and compliance dashboard" width="300">
+      </a>
+      <br><strong>Patch Compliance</strong>
+    </td>
+    <td align="center">
+      <a href="assets/Inventory.png">
+        <img src="assets/Inventory.png" alt="Google Cloud inventory and governance dashboard" width="300">
+      </a>
+      <br><strong>Cloud Inventory</strong>
+    </td>
+  </tr>
+</table>
